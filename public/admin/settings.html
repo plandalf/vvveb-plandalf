@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <link rel="icon" href="/favicon.ico">
+  <base href="">
+
+  <title>Vvveb - Plandalf</title>
+
+  <link href="css/admin.css" rel="stylesheet">
+</head>
+
+
+<body>
+
+  <div id="container">
+
+    <aside class="sidebar" data-v-copy-from="index.html,.sidebar"></aside>
+
+
+    <main>
+
+      <header class="clearfix top-header" data-v-copy-from="index.html,.top-header">
+      </header>
+
+      <form id="settings-form" action="" method="post" class="settings" >
+        <input type="hidden" name="action" id="action" value="save">
+        <input type="hidden" name="csrf" data-v-csrf>
+
+        <header class="actions">
+          <div class="title">
+            <h4 class="text-muted mt-2">
+              <svg class="svg-icon la-lg" aria-hidden="true"><use href="/admin/default/img/icons.svg#file-code"></use></svg>
+              Plandalf
+            </h4>
+          </div>
+          <div class="btns">
+      <a href="{$this.adminPath}index.php?module=plugin/plugins" title="Plugins list"
+          class="btn btn-icon btn-outline-secondary me-2">
+            <svg class="svg-icon" aria-hidden="true"><use href="/admin/default/img/icons.svg#arrow-left"></use></svg><span>Plugins list</span>
+      </a>
+          <button type="submit" href="" class="btn btn-primary btn-icon ms-1" title="Save settings">
+            <svg class="svg-icon" aria-hidden="true"><use href="/admin/default/img/icons.svg#pencil"></use></svg> Save settings
+          </button>
+          </div>
+        </header>
+        <div>
+          <section id="main-content">
+
+           <div class="notifications" data-v-notifications data-v-copy-from="index.html,.notifications"></div>
+
+            <section class="content clearfix settings">
+<div class="card p-4 d-grid gap-3">
+ <div><label for="pd-host" class="d-block mb-2">Plandalf host</label>
+ <input id="pd-host" class="form-control" name="host" required>
+ <small>Deadline timers need your shop’s own host ending in .plandalf.dev.</small></div>
+ <div><label for="pd-mode" class="d-block mb-2">Default mode</label>
+ <select class="form-select" name="mode" id="pd-mode"><option value="live">Live</option><option id="pd-test" value="test">Test</option></select>
+ <small>Add your site's address in Plandalf under Settings &gt; Advanced &gt; Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test.</small></div>
+ <label><input class="form-check-input" type="checkbox" name="always" value="1" id="pd-always"> Load on every page</label>
+</div></section></section></div></form></main></div>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script id="admin-js" type="module" src="/js/admin.js"></script>
+<script id="theme-js" src="js/theme.js"></script>
+</body></html>
